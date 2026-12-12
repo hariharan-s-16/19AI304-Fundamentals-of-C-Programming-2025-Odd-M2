@@ -86,7 +86,8 @@ int main() {
 }
 ```
 # Output:
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/d6a18c4e-f393-4212-84ab-89b71207bbee" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/526fdea9-1114-4d4f-9c31-f07baed800f8" />
+
 
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
@@ -134,7 +135,8 @@ int main() {
 }
 ```
 # Output:
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/c7b461d5-9dfe-458b-a135-349565aa5b87" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/2f8b4b9e-dd8b-4af9-92b9-e9c7b8a47d2c" />
+
 
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
@@ -205,7 +207,8 @@ int main() {
 }
 ```
 # Output:
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/1a7d32fa-a322-4e9a-beae-ea9c871a5779" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/abe44fd4-5f47-49fd-9989-424b52fbc838" />
+
 
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
@@ -292,7 +295,7 @@ int main() {
 }
 ```
 # Output:
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/7c103e86-9f8b-422a-b019-b1df654589db" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/25083579-29de-4565-985a-df7215fc3115" />
 
 # Result: 
   Thus, the program was implemented and executed successfully, and the required output was obtained.
@@ -375,7 +378,7 @@ int main() {
 }
 ```
 #output:
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/694a1f1a-ba6c-4035-a3a0-98de1394d9ec" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/e561b7b5-33ec-4b83-8934-166fac67ea53" />
 
 # Result:
   Thus, the program was implemented and executed successfully, and the required output was obtained.
